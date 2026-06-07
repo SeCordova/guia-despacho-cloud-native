@@ -1,0 +1,6 @@
+com\transporte\guia_despacho\config\S3Config.class
+com\transporte\guia_despacho\GuiaDespachoApplication.class
+com\transporte\guia_despacho\service\S3Service.class
+com\transporte\guia_despacho\model\Guia.class
+com\transporte\guia_despacho\service\EfsService.class
+com\transporte\guia_despacho\controller\GuiaController.class
